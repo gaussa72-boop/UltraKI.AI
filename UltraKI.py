@@ -45,7 +45,7 @@ def redirect_legacy_ui_to_canonical():
 
 @app.route("/")
 def index():
-    return redirect(url_for("dashboard")) if "user_id" in session else redirect(url_for("login"))
+    return redirect("https://quantum-ki-ultra-pro-v2.onrender.com/", code=302)
 
 @app.route("/health")
 @app.route("/api/health")
